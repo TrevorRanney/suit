@@ -120,7 +120,7 @@ describe( "The server", () => {
     });
 
     it("starts an http server", () => {
-        this.server.httpPort = 99;
+        this.server.httpPort = 8084;
         spyOn(http, 'createServer').and.callThrough();
         this.server.start();
         expect(http.createServer).toHaveBeenCalled();
